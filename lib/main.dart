@@ -32,7 +32,7 @@ class MainApp extends StatelessWidget {
               ),
               SizedBox(height: 20),
               Image.network(
-                'https://www.destination-algerie.net/media/2022/11/Village-de-Zoubga-en-Kabylie.webp',
+                'https://tse4.mm.bing.net/th/id/OIP.7BEVpErBHX6tel205YUldAHaE5?pid=Api&P=0&h=180',
                 width: 200,
               ),
               SizedBox(height: 20),

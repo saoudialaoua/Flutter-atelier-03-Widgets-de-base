@@ -17,7 +17,33 @@ class MainApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.blueAccent,
         ),
-        body: Center(child: Text('bienvenue dans cet atelier')),
+        body: Container(
+          alignment: Alignment.topCenter,
+          child: Column(
+            children: [
+              SizedBox(height: 20),
+              Text(
+                'bienvenue a zoubga!',
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.black,
+                ),
+              ),
+              SizedBox(height: 20),
+              Image.network(
+                'https://www.destination-algerie.net/media/2022/11/Village-de-Zoubga-en-Kabylie.webp',
+                width: 200,
+              ),
+              SizedBox(height: 20),
+              Text(
+                'village zoubga en kabylie le meilleur village le plus propre de la wilaya tizi_ouzou deux fois consecutive ',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }
